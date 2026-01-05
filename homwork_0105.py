@@ -14,4 +14,4 @@ import random
 whatMenu = random.randint(1,8)
 menu = [1, 2, 3, 4, 5, 6, 7]
 
-print("오늘 점심 뭐 먹지? >>", whatMenu)
+print("☆ 오늘 점심 뭐 먹지? ☆ \n 1. 짜장면 \n 2. 짬뽕 \n 3. 김치찌개 \n 4. 돈까스 \n 5. 한식뷔페 \n 6. 도시락 \n 7. 부대찌개 \n 오늘 점심 메뉴 >>", whatMenu)
