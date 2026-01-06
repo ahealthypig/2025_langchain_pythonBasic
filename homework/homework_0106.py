@@ -43,9 +43,9 @@ print(f"총 이자는 {total_interest:.3f}만 원입니다.")
 # ----------------------- AI 참고 ---------------------------
 
 tax = float(input("이자소득세율(%) >> ")) / 100
-target = int(input("목표금액(만 원, 세후 만기수령액 기준) >> "))
+target = float(input("목표금액(만 원, 세후 만기수령액 기준) >> "))
 r = float(input("연이율(%, 단리) >> ")) / 100
-p = int(input("월 납입금(만 원) >> "))
+p = float(input("월 납입금(만 원) >> "))
 
 print("")
 
