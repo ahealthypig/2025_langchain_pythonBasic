@@ -42,31 +42,31 @@ print(f"총 이자는 {total_interest:.3f}만 원입니다.")
 
 # ----------------------- AI 참고 ---------------------------
 
-tax = float(input("이자소득세율(%) (예: 15.4) >> ")) / 100
-target = float(input("목표금액(만 원, 세후 만기수령액 기준) >> "))
+tax = float(input("이자소득세율(%) >> ")) / 100
+target = int(input("목표금액(만 원, 세후 만기수령액 기준) >> "))
 r = float(input("연이율(%, 단리) >> ")) / 100
-p = float(input("월 납입금(만 원) >> "))
+p = int(input("월 납입금(만 원) >> "))
 
 print("")
 
 n = 0
-principal = 0.0
-interest_pre = 0.0
-interest_after = 0.0
-total_after = 0.0
+principal = 0
+interest_pre = 0
+interest_after = 0
+total_after = 0
 
-while total_after < target:
+while total_after < target :
     n = n + 1
     principal = p * n
-    interest_pre = p * r * (n * (n + 1)) / (2 * 12)   # 단리 적금 세전 총이자 [web:1]
-    interest_after = interest_pre * (1 - tax)         # 세후 이자(이자에 세율 적용) [web:15]
+    interest_pre = p * r * (n * (n + 1)) / (2 * 12)   
+    interest_after = interest_pre * (1 - tax)         
     total_after = principal + interest_after
 
 print(f"필요 납입기간: {n}개월")
-print(f"총 납입원금: {principal:.3f}만 원")
-print(f"총 이자(세전): {interest_pre:.3f}만 원")
-print(f"총 이자(세후): {interest_after:.3f}만 원")
-print(f"만기수령액(세후): {total_after:.3f}만 원")
+print(f"총 납입원금: {principal:.0f}만 원")
+print(f"총 이자(세전): {interest_pre:.0f}만 원")
+print(f"총 이자(세후): {interest_after:.0f}만 원")
+print(f"만기수령액(세후): {total_after:.0f}만 원")
 
 
 
