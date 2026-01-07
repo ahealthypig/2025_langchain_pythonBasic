@@ -33,3 +33,7 @@ print(student1.values())    # student1의 모든 value값 출력
 
 
 print(student1.items())     # student1의 모든 값 출력 [(key, value), (key, value), (key, value), ...]
+
+print('모바일' in student1)
+print('몸무게' in student1)
+
