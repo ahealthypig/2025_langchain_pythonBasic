@@ -15,7 +15,7 @@ print("-" * 55)
 print(f"{'학번':<7} {'이름':<6} {'국어':<2} {'영어':<2} {'수학':<2} {'총점':<4} {'평균':<4} {'학점':<1}")
 
 # 표 그리드 만들기
-print("-" * 55)
+print("-" * 50)
 
 # s에 class_score 변수 담고, 총점과 평균 구하는 식 정하기
 for s in class_score : 
@@ -39,4 +39,4 @@ for s in class_score :
     print(f"{num:<9} {name:<4} {kor:>4} {eng:>4} {math:>4} {total:>5} {avg:>7.2f} {g:>4}")
 
 # 표 그리드 만들기
-print("-" * 55)
+print("-" * 50)
