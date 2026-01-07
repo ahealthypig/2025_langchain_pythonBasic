@@ -1,6 +1,6 @@
 a = 'Hello'
 b = 'Python'
-print(a + " " + b)
+print(a + ", " + b)
 
 print("\"평범\"의 연속은 \"비범\"이다")
 print('가는말이 고와야 \n \'오는말\'이 곱다')
