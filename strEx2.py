@@ -64,12 +64,13 @@ print(str8.join('abc'))
 
 # 전화번호를 입력받아서 중간 4글자를 #으로 바꾸기
 
-mobile = (input("전화번호를 입력하세요 >>"))
+mobile = (input("전화번호를 입력하세요 >> "))
 first = mobile[0:3]; mid = mobile[3:7]; end = mobile[7:]
 
 mid2 = mid.replace('1234', '####')
 
-print(mid2)
+# print(mid2)       출력확인용
+
 print(f"{first}-{mid2}-{end}")
 
 
