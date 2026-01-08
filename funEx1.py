@@ -47,14 +47,27 @@ def myDiv(a, b) :
 def myMul(a, b) : 
     return a * b
 
+def myOperator(a, b, oper) : 
+    result = 0 ;
+    if oper == '+' : 
+        result = myAdd(a, b)
+    elif oper == '-' : 
+        result == mySub(a, b)
+    elif oper == '*' : 
+        result == myMul(a, b)
+    
+
+
 a = int(input("a 입력 : "))
 b = int(input("b 입력 : "))
+oper = inpu("연산자 입력 >> ")
 
 print(myAdd(a, b))
 print(mySub(a, b))
 print(myDiv(a, b))
 print(myMul(a, b))
 
+print(myOperator)
 
 # 연습문제 ) a를 b번 곱하는 함수를 만들어라
 
@@ -69,3 +82,13 @@ def nMul2(a, b) :
 
 print(nMul(a, b))
 print(nMul2(a, b))
+
+W
+def mySum(list) : 
+    print(list)
+    list[0] = 10
+    return list
+
+
+List = [1,2,3,4,10]
+print(mySum(list))
