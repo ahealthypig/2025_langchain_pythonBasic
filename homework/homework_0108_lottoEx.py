@@ -26,22 +26,21 @@ print('이번 주 로또 번호 : ', lotto)
 
 
 # ----------------------------------------------- 내가 함...ㅎㅋ
-# # lottoNum이 n이랑 같다면 True
-# def isDuplicate(lottoNum, n) :
-#     if n in lottoNum : 
-#         return True
-#     else : 
-#         return False
+# lottoNum이 n이랑 같다면 True
+def isDuplicate(lottoNum, n) :
+    if n in lottoNum : 
+        return True
+    else : 
+        return False
 
-# # 추첨 된 번호를 담을 통을 만든다.
-# lottoNum = []
-# # 1~45까지의 숫자를 랜덤으로 추출한다.
-# for i in range(6) :
-#     lottoNum.append(random.randrange(1,46))
-# print(lottoNum)
+# 추첨 된 번호를 담을 통을 만든다.
+lottoNum = []
+# 1~45까지의 숫자를 랜덤으로 추출한다.
+for i in range(6) :
+    lottoNum.append(random.randrange(1,46))
 
 
-# # 로또 번호는 랜덤으로,
-# lottoNum = sorted(random)
+# 로또 번호 정렬
+lottoNum.sort()
 
-# print("로또 추천번호 : ", lottoNum)
+print("로또 추천번호 : ", lottoNum)
