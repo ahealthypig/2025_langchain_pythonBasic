@@ -1,0 +1,22 @@
+# Snack(과자) 객체를 만든다.
+# Snack은 productName, weight, price라는 속성을 가지고 있다.
+# 생성자를 만들고, 생성자에서 상품명, 중량, 가격을 각각 초기화 할 수 있도록 만드세요.
+# Snack은 displayInfo() 메서드를 가지고 있고, 
+# displayInfo 메서드를 호출하면 상품명, 중량, 가격이 출력된다.
+
+class Snack : 
+    productName = ""
+    weight = 0.0
+    price = 0
+    
+    # 생성자 역할 : 멤버 변수(필드)의 값을 초기화
+    def __init__(self, productName="", wight=0.0, price=0) :        # 약식
+        self.productName = productName
+        self.weight = wight
+        self.price = price
+
+# displayInfo() 메서드
+    def displayInfo(self) : 
+        print(f"상품명 : {self.productName}\n상품 무게 : {self.weight}g\n상품 가격 : {self.price}원")
+        
+
