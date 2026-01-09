@@ -22,5 +22,12 @@ class Snack :
 # displayInfo() 메서드
     def displayInfo(self) : 
         print(f"상품명 : {self.productName}\n상품무게 : {self.weight}g\n상품가격 : {self.price}원\n과자갯수 : {Snack.cnt}개\n영양성분 : {self.nutrition}")
-        
 
+    def to_dic(self) :
+        return {
+            "productName" : self. productName,
+            "weigh" : self.weight,
+            "price" : self.price,
+            "nutrition" : self.nutrition
+
+        }
